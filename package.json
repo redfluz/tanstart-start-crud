@@ -1,0 +1,40 @@
+{
+  "name": "tanstack-crud-full",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "rsbuild dev --port 3000",
+    "generate-routes": "rsbuild build",
+    "build": "rsbuild build",
+    "typecheck": "tsc --noEmit",
+    "start": "srvx --prod -s ../client dist/server/index.js",
+    "preview": "rsbuild preview",
+    "format": "biome format",
+    "lint": "biome lint",
+    "check": "biome check"
+  },
+  "dependencies": {
+    "@tanstack/solid-form": "^1.33.6",
+    "@tanstack/solid-query": "^5.108.8",
+    "@tanstack/solid-query-devtools": "^5.108.8",
+    "@tanstack/solid-router": "1.170.44",
+    "@tanstack/solid-router-devtools": "1.167.5",
+    "@tanstack/solid-start": "1.170.1",
+    "@tanstack/solid-table": "^9.3.1",
+    "mysql2": "^3.27.0",
+    "solid-js": "^1.9.12",
+    "srvx": "^0.12.7",
+    "sweetalert2": "^11.26.28",
+    "tailwindcss": "^4.1.18",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.5",
+    "@rsbuild/core": "^2.1.13",
+    "@rsbuild/plugin-babel": "^1.2.1",
+    "@rsbuild/plugin-solid": "^1.2.2",
+    "@rsbuild/plugin-tailwindcss": "^2.0.3",
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.2"
+  }
+}
